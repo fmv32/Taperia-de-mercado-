@@ -10,7 +10,7 @@
 *{box-sizing:border-box}body{margin:0;background:var(--crema);color:var(--tinta);font-family:Georgia,'Times New Roman',serif}
 header{text-align:center;padding:2.2rem 1rem 1rem}
 .logo-img{width:92px;height:92px;border-radius:50%;border:1px solid #e7ddcd}
-.hero{max-width:720px;margin:1rem auto 0;padding:0 1.1rem}.hero-card{background:linear-gradient(135deg,#7a1f2b,#4a121c);color:#faf6ef;border-radius:18px;padding:1.4rem 1.3rem}.hero-card h2{color:#faf6ef;margin:0 0 .4rem}.hero-card p{margin:0;opacity:.92;line-height:1.5}
+.hero{max-width:720px;margin:1rem auto 0;padding:0 1.1rem}.carrusel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:18px;scrollbar-width:none}.carrusel img{flex:0 0 100%;scroll-snap-align:start;width:100%;display:block;aspect-ratio:4/3;object-fit:cover}.puntos{text-align:center;margin:.5rem 0 1rem}.puntos span{display:inline-block;width:8px;height:8px;border-radius:50%;background:#d9c9b4;margin:0 3px}.puntos span.activo{background:#7a1f2b}.hero-card{background:linear-gradient(135deg,#7a1f2b,#4a121c);color:#faf6ef;border-radius:18px;padding:1.4rem 1.3rem}.hero-card h2{color:#faf6ef;margin:0 0 .4rem}.hero-card p{margin:0;opacity:.92;line-height:1.5}
 h1{margin:.2rem 0 0;font-size:1.9rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
 .lema{color:var(--burdeos);letter-spacing:.35em;text-transform:uppercase;font-size:.75rem;margin-top:.35rem}
 .datos{color:var(--suave);font-size:.9rem;margin-top:.8rem}
@@ -36,12 +36,23 @@ footer{text-align:center;color:var(--suave);font-size:.85rem;padding:2rem 1rem 3
 <div class="lema">Tapeo de mercado</div>
 <div class="datos" id="datos"></div>
 </header>
-<div class="hero"><img id="foto-local" alt="El local" style="width:100%;border-radius:18px;display:block;margin-bottom:1rem"><img id="foto-hero" alt="Ensaladilla de gambas cristal" style="width:100%;border-radius:18px;display:block;margin-bottom:1rem"><img id="foto-bravas" alt="Patatas bravas" style="width:100%;border-radius:18px;display:block;margin-bottom:1rem"><img id="foto-burguer" alt="Hamburguesa de ternera retinta" style="width:100%;border-radius:18px;display:block;margin-bottom:1rem"><div class="hero-card"><h2>Tapeo de mercado en Montequinto</h2><p>Producto de mercado, tapeo cuidado y carta de vinos para compartir. Ensaladilla de gambas cristal, mojama con trufa, barbacoa y postres de la casa.</p></div></div>
+<div class="hero"><div class="carrusel" id="carrusel">
+<img id="foto-local" alt="El local">
+<img id="foto-hero" alt="Ensaladilla de gambas cristal">
+<img id="foto-bravas" alt="Patatas bravas">
+<img id="foto-burguer" alt="Hamburguesa de ternera retinta">
+</div>
+<div class="puntos" id="puntos"></div>
+<div class="hero-card"><h2>Tapeo de mercado en Montequinto</h2><p>Producto de mercado, tapeo cuidado y carta de vinos para compartir. Ensaladilla de gambas cristal, mojama con trufa, barbacoa y postres de la casa.</p></div></div>
 <nav id="nav"></nav>
 <main id="carta"></main>
 <footer>Precios en euros, IVA incluido.</footer>
 <script src="foto-ensaladilla.js?v=2"></script><script src="foto-local.js?v=2"></script><script src="foto-bravas.js?v=2"></script><script src="foto-burguer.js?v=2"></script>
-<script>document.getElementById("foto-hero").src=window.FOTO_ENSALADILLA;document.getElementById("foto-local").src=window.FOTO_LOCAL;document.getElementById("foto-bravas").src=window.FOTO_BRAVAS;document.getElementById("foto-burguer").src=window.FOTO_BURGUER;</script>
+<script>document.getElementById("foto-hero").src=window.FOTO_ENSALADILLA;document.getElementById("foto-local").src=window.FOTO_LOCAL;document.getElementById("foto-bravas").src=window.FOTO_BRAVAS;document.getElementById("foto-burguer").src=window.FOTO_BURGUER;
+const car=document.getElementById('carrusel'),pts=document.getElementById('puntos');
+for(let i=0;i<4;i++){const d=document.createElement('span');if(i===0)d.className='activo';pts.appendChild(d);}
+car.addEventListener('scroll',()=>{const i=Math.round(car.scrollLeft/car.clientWidth);[...pts.children].forEach((d,j)=>d.className=j===i?'activo':'');});
+setInterval(()=>{const i=Math.round(car.scrollLeft/car.clientWidth);car.scrollTo({left:((i+1)%4)*car.clientWidth,behavior:'smooth'});},4000);</script>
 <script>
 const fmt=n=>n==null?'–':n.toFixed(2).replace('.',',');
 fetch('carta.json').then(r=>r.json()).then(d=>{
