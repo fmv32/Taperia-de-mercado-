@@ -36,12 +36,12 @@ footer{text-align:center;color:var(--suave);font-size:.85rem;padding:2rem 1rem 3
 <div class="lema">Tapeo de mercado</div>
 <div class="datos" id="datos"></div>
 </header>
-<div class="hero"><img id="foto-local" alt="El local" style="width:100%;border-radius:18px;display:block;margin-bottom:1rem"><img id="foto-hero" alt="Ensaladilla de gambas cristal" style="width:100%;border-radius:18px;display:block;margin-bottom:1rem"><div class="hero-card"><h2>Tapeo de mercado en Montequinto</h2><p>Producto de mercado, tapeo cuidado y carta de vinos para compartir. Ensaladilla de gambas cristal, mojama con trufa, barbacoa y postres de la casa.</p></div></div>
+<div class="hero"><img id="foto-local" alt="El local" style="width:100%;border-radius:18px;display:block;margin-bottom:1rem"><img id="foto-hero" alt="Ensaladilla de gambas cristal" style="width:100%;border-radius:18px;display:block;margin-bottom:1rem"><img id="foto-bravas" alt="Patatas bravas" style="width:100%;border-radius:18px;display:block;margin-bottom:1rem"><div class="hero-card"><h2>Tapeo de mercado en Montequinto</h2><p>Producto de mercado, tapeo cuidado y carta de vinos para compartir. Ensaladilla de gambas cristal, mojama con trufa, barbacoa y postres de la casa.</p></div></div>
 <nav id="nav"></nav>
 <main id="carta"></main>
 <footer>Precios en euros, IVA incluido.</footer>
-<script src="foto-ensaladilla.js"></script><script src="foto-local.js"></script>
-<script>document.getElementById("foto-hero").src=window.FOTO_ENSALADILLA;document.getElementById("foto-local").src=window.FOTO_LOCAL;</script>
+<script src="foto-ensaladilla.js"></script><script src="foto-local.js"></script><script src="foto-bravas.js"></script>
+<script>document.getElementById("foto-hero").src=window.FOTO_ENSALADILLA;document.getElementById("foto-local").src=window.FOTO_LOCAL;document.getElementById("foto-bravas").src=window.FOTO_BRAVAS;</script>
 <script>
 const fmt=n=>n==null?'–':n.toFixed(2).replace('.',',');
 fetch('carta.json').then(r=>r.json()).then(d=>{
