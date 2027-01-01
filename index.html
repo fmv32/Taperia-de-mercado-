@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alberto Mancheño · Tapeo de mercado</title>
+<meta name="description" content="Carta de Alberto Mancheño, tapeo de mercado en Montequinto.">
+<style>
+:root{--crema:#faf6ef;--burdeos:#7a1f2b;--tinta:#22201d;--suave:#8a7f72}
+*{box-sizing:border-box}body{margin:0;background:var(--crema);color:var(--tinta);font-family:Georgia,'Times New Roman',serif}
+header{text-align:center;padding:2.2rem 1rem 1rem}
+.logo{font-size:2.6rem;line-height:1;color:var(--tinta)}
+h1{margin:.2rem 0 0;font-size:1.9rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.lema{color:var(--burdeos);letter-spacing:.35em;text-transform:uppercase;font-size:.75rem;margin-top:.35rem}
+.datos{color:var(--suave);font-size:.9rem;margin-top:.8rem}
+.datos a{color:var(--burdeos);text-decoration:none}
+nav{position:sticky;top:0;background:var(--crema);border-block:1px solid #e7ddcd;display:flex;gap:.4rem;overflow-x:auto;padding:.6rem .8rem;scrollbar-width:none}
+nav a{flex:0 0 auto;color:var(--burdeos);text-decoration:none;border:1px solid #d9c9b4;border-radius:999px;padding:.35rem .8rem;font-size:.85rem}
+main{max-width:720px;margin:0 auto;padding:0 1.1rem 3rem}
+section{margin-top:2.2rem}
+h2{color:var(--burdeos);font-size:1.45rem;font-weight:500;margin:0 0 .4rem}
+.columnas,.plato{display:grid;grid-template-columns:1fr repeat(3,3.2rem);gap:.3rem;align-items:baseline}
+.columnas{color:var(--burdeos);font-size:.8rem;text-align:right}
+.plato{padding:.45rem 0;border-bottom:1px dotted #e0d3bd}
+.plato .nombre{font-size:1rem}
+.plato .precio{text-align:right;font-variant-numeric:tabular-nums}
+.fuera{background:#fff;border:1px solid #e7ddcd;border-radius:14px;padding:1rem 1.1rem}
+footer{text-align:center;color:var(--suave);font-size:.85rem;padding:2rem 1rem 3rem}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">A</div>
+<h1>Alberto Mancheño</h1>
+<div class="lema">Tapeo de mercado</div>
+<div class="datos" id="datos"></div>
+</header>
+<nav id="nav"></nav>
+<main id="carta"></main>
+<footer>Precios en euros, IVA incluido.</footer>
+<script>
+const fmt=n=>n==null?'–':n.toFixed(2).replace('.',',');
+fetch('carta.json').then(r=>r.json()).then(d=>{
+  document.getElementById('datos').innerHTML=`${d.negocio.direccion} · <a href="tel:${d.negocio.telefono.replaceAll(' ','')}">${d.negocio.telefono}</a> · <a href="${d.negocio.instagram}">Instagram</a>`;
+  const nav=document.getElementById('nav'),main=document.getElementById('carta');
+  const secciones=[];
+  if(d.fueraDeCarta&&d.fueraDeCarta.length)secciones.push({titulo:'Fuera de carta',columnas:[''],platos:d.fueraDeCarta,fuera:true});
+  secciones.push(...d.secciones);
+  secciones.forEach((s,i)=>{
+    const id='s'+i;
+    nav.insertAdjacentHTML('beforeend',`<a href="#${id}">${s.titulo}</a>`);
+    const cols=s.columnas.length;
+    const grid=`grid-template-columns:1fr repeat(${cols},3.2rem)`;
+    let html=`<section id="${id}"${s.fuera?' class="fuera"':''}><h2>${s.titulo}</h2>`;
+    html+=`<div class="columnas" style="${grid}"><span></span>${s.columnas.map(c=>`<span>${c}</span>`).join('')}</div>`;
+    s.platos.forEach(p=>{
+      html+=`<div class="plato" style="${grid}"><span class="nombre">${p.nombre}</span>${p.precios.map(x=>`<span class="precio">${fmt(x)}</span>`).join('')}</div>`;
+    });
+    main.insertAdjacentHTML('beforeend',html+'</section>');
+  });
+});
+</script>
+</body>
+</html>
