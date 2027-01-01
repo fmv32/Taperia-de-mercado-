@@ -1,1 +1,507 @@
-{"fueraDeCarta":[],"negocio":{"direccion":"Calle Ámsterdam, 18 · Montequinto","instagram":"https://www.instagram.com/albertomancheno_/","lema":"Tapeo de mercado","nombre":"Alberto Mancheño","telefono":"854 64 48 07"},"secciones":[{"columnas":["tapa","media","ración"],"platos":[{"nombre":"Espinacas fritas con langostinos, queso de cabra y anacardos","precios":[null,null,7.5]},{"nombre":"Tomate aliñado con aguacate y melva","precios":[null,null,7]},{"nombre":"Mezclum con pollo crujiente, parmesano, tomate y vinagreta de mango","precios":[null,null,7.5]}],"titulo":"Algo fresco"},{"columnas":["tapa","media","ración"],"platos":[{"nombre":"Mojama con aceite de trufa y polvo de almendra frita","precios":[3.5,7,10]},{"nombre":"Ensaladilla de pulpo y gambas con mahonesa de marisco","precios":[3.5,7,10]},{"nombre":"Queso payoyo con mermelada y cebolla frita","precios":[3.5,7,10]},{"nombre":"Mini burguer de buey con bacon, cheddar y cebolla crujiente","precios":[3.5,null,null]},{"nombre":"Patatas bravas","precios":[3,6,null]},{"nombre":"Lagrimitas de atún con alioli de ajo negro","precios":[3.5,7,10]},{"nombre":"Gyozas de pollo con mahonesa de soja","precios":[3.5,7,10]},{"nombre":"Pimientos del piquillo rellenos con parmesano gratinado","precios":[3.5,7,10]},{"nombre":"Croquetas de queso Don Apolonio sobre mermelada de tomate","precios":[3,7,10]},{"nombre":"Bastón de berenjena frita con miel de caña y salmorejo","precios":[3,7,10]},{"nombre":"Solomillo a la brasa con crema de parmesano y bacon crujiente","precios":[null,null,12]},{"nombre":"Huevos rotos de corral con patatas y jamón ibérico","precios":[3.5,null,8.5]},{"nombre":"Lasaña de ternera retinta","precios":[null,null,8.5]}],"titulo":"Nuestro tapeo"},{"columnas":["tapa","media","ración"],"platos":[{"nombre":"Abanico","precios":[3,null,12]},{"nombre":"Churrasco de pollo","precios":[null,null,8]},{"nombre":"Entraña de angus","precios":[null,null,12]},{"nombre":"Solomillo de cerdo","precios":[null,null,12]},{"nombre":"Lomo bajo de vaca","precios":[null,null,14]},{"nombre":"Tiras ibéricas","precios":[null,null,12]},{"nombre":"Hamburguesa de ternera retinta con cheddar, bacon y huevo frito","precios":[null,null,8.5]}],"titulo":"Barbacoa"},{"columnas":["tapa","media","ración"],"platos":[{"nombre":"Solomillo al whisky","precios":[3,7,10]},{"nombre":"Lagrimitas de pollo","precios":[3,7,10]},{"nombre":"Flamenquín","precios":[null,null,6]},{"nombre":"Serranito de pollo o solomillo","precios":[null,null,5]},{"nombre":"Patatas gratinadas","precios":[3.5,null,7]}],"titulo":"Los clásicos"},{"columnas":[""],"platos":[{"nombre":"Tarta de la abuela","precios":[5]},{"nombre":"Sopa fría de chocolate blanco con trozos de brownie","precios":[5]},{"nombre":"Tarta de galleta Lotus","precios":[5]},{"nombre":"Tarta de queso Payoyo al horno","precios":[5]},{"nombre":"Torrija de pan brioche caramelizada con crema de queso mascarpone y helado de avellana","precios":[6]}],"titulo":"Postres"},{"columnas":["botella"],"platos":[{"nombre":"Finca Resalso · 100% tinto fino (Emilio Moro)","precios":[15]},{"nombre":"Pruno · 90% tempranillo, 10% cabernet sauvignon (Finca Villacreces)","precios":[17]},{"nombre":"Carmelo Rodero · 100% tinta del país","precios":[17.5]},{"nombre":"Pago de Capellanes · 100% tempranillo","precios":[21]},{"nombre":"Matarromera · 100% tinta del país","precios":[25]},{"nombre":"Protos Roble · 100% tinto fino","precios":[14]},{"nombre":"Emilio Moro · 100% tinto fino","precios":[24]},{"nombre":"Vilano Roble · 100% tempranillo","precios":[12]},{"nombre":"Vilano Black · 100% tempranillo","precios":[14]},{"nombre":"La Baraja · 75% tinto fino, 15% cabernet, 10% merlot (Vilano)","precios":[32]}],"titulo":"Carta de vinos · Ribera del Duero"},{"columnas":["botella"],"platos":[{"nombre":"Ramón Bilbao · 100% tempranillo","precios":[14]},{"nombre":"Azpilicueta · 85% tempranillo, 10% graciano, 5% mazuelo","precios":[14]},{"nombre":"Luis Cañas · 100% tempranillo","precios":[16]},{"nombre":"Muga · 70% tempranillo, 20% garnacha, 5% graciano, 5% mazuelo","precios":[23]},{"nombre":"Viña Ardanza Reserva · 78% tempranillo, 22% garnacha (La Rioja Alta)","precios":[28]},{"nombre":"Marqués de Vargas · 80% tempranillo, 15% mazuelo, 5% garnacha","precios":[23]}],"titulo":"Carta de vinos · Riojas"},{"columnas":["botella"],"platos":[{"nombre":"José Pariente · 100% verdejo (D.O. Rueda)","precios":[16]},{"nombre":"Árabe · 100% sauvignon blanc (Sani)","precios":[11]},{"nombre":"Ramón Bilbao · 100% verdejo (D.O. Rueda)","precios":[12]},{"nombre":"Protos · 100% verdejo (D.O. Rueda)","precios":[12]},{"nombre":"Viña Esmeralda · 85% moscatel, 15% gewürztraminer (Torres)","precios":[14.5]},{"nombre":"Martín Códax · 100% albariño","precios":[16]},{"nombre":"Viña Sol · 80% garnacha blanca, 20% parellada (Torres)","precios":[12]}],"titulo":"Carta de vinos · Blancos"},{"columnas":["copa","botella"],"platos":[{"nombre":"Solera","precios":[2.5,12]},{"nombre":"Pedro Ximénez","precios":[2,10]},{"nombre":"Alfonso","precios":[2.5,12]},{"nombre":"Tío Pepe","precios":[2.5,12]},{"nombre":"San León","precios":[2,10]},{"nombre":"Papirusa","precios":[3,14]}],"titulo":"Dulces y generosos"},{"columnas":["botella"],"platos":[{"nombre":"Vilano Think Pink Espumoso · 100% tempranillo","precios":[12]}],"titulo":"Rosado Ribera del Duero"}]}
+{
+ "fueraDeCarta": [],
+ "negocio": {
+  "direccion": "Calle Ámsterdam, 18 · Montequinto",
+  "instagram": "https://www.instagram.com/albertomancheno_/",
+  "lema": "Tapeo de mercado",
+  "nombre": "Alberto Mancheño",
+  "telefono": "854 64 48 07"
+ },
+ "secciones": [
+  {
+   "titulo": "Algo fresco",
+   "columnas": [
+    "ración"
+   ],
+   "platos": [
+    {
+     "nombre": "Tomate aliñado con aguacate y melva",
+     "precios": [
+      8.5
+     ]
+    },
+    {
+     "nombre": "Espinacas fritas con langostinos, queso de cabra y anacardos",
+     "precios": [
+      9.5
+     ]
+    },
+    {
+     "nombre": "Mezclum con pollo crujiente, parmesano, tomate y vinagreta de mango",
+     "precios": [
+      9.5
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Nuestro tapeo",
+   "columnas": [
+    "media",
+    "ración"
+   ],
+   "platos": [
+    {
+     "nombre": "Patatas bravas",
+     "precios": [
+      8,
+      null
+     ]
+    },
+    {
+     "nombre": "Mojama con aceite de trufa y polvo de almendra frita",
+     "precios": [
+      8.5,
+      12
+     ]
+    },
+    {
+     "nombre": "Ensaladilla de pulpo y gambas con mahonesa de marisco",
+     "precios": [
+      8.5,
+      12
+     ]
+    },
+    {
+     "nombre": "Queso payoyo con mermelada y cebolla frita",
+     "precios": [
+      8.5,
+      12
+     ]
+    },
+    {
+     "nombre": "Lagrimitas de atún con alioli de ajo negro",
+     "precios": [
+      8.5,
+      12
+     ]
+    },
+    {
+     "nombre": "Gyozas de pollo con mahonesa de soja",
+     "precios": [
+      8.5,
+      12
+     ]
+    },
+    {
+     "nombre": "Croquetas de queso Don Apolonio sobre mermelada de tomate",
+     "precios": [
+      8.5,
+      12
+     ]
+    },
+    {
+     "nombre": "Bastón de berenjena frita con miel de caña y salmorejo",
+     "precios": [
+      8.5,
+      12
+     ]
+    },
+    {
+     "nombre": "Huevos rotos de corral con patatas y jamón ibérico",
+     "precios": [
+      8.5,
+      12
+     ]
+    },
+    {
+     "nombre": "Lasaña de ternera retinta",
+     "precios": [
+      null,
+      12
+     ]
+    },
+    {
+     "nombre": "Solomillo a la brasa con crema de parmesano y bacon crujiente",
+     "precios": [
+      null,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Las Especialidades de Alberto",
+   "columnas": [
+    "ración"
+   ],
+   "platos": [
+    {
+     "nombre": "Canelón de rape y gambas con crema de puerros",
+     "precios": [
+      10.5
+     ]
+    },
+    {
+     "nombre": "Noodles thai con pollo, verduras y salsa yakisoba",
+     "precios": [
+      14
+     ]
+    },
+    {
+     "nombre": "Tacos de costilla deshilachada con queso mejicano, cebolla morada y cilantro",
+     "precios": [
+      14
+     ]
+    },
+    {
+     "nombre": "Tacos de gambón crujiente, mezclum, cilantro y alioli",
+     "precios": [
+      14
+     ]
+    },
+    {
+     "nombre": "Carrillá al vino tinto sobre parmentier de patata y trufa",
+     "precios": [
+      14
+     ]
+    },
+    {
+     "nombre": "Ñoquis con salsa de pesto de almendra, pollo asado y tomate deshidratado",
+     "precios": [
+      14
+     ]
+    },
+    {
+     "nombre": "Risotto con crema de trufa, huevo frito y jamón ibérico",
+     "precios": [
+      14
+     ]
+    },
+    {
+     "nombre": "Solomillo de atún en salsa teriyaki sobre verduras salteadas al wok",
+     "precios": [
+      14
+     ]
+    },
+    {
+     "nombre": "Gambón al ajillo con huevo frito y alioli de albahaca",
+     "precios": [
+      14
+     ]
+    },
+    {
+     "nombre": "Pulpo a la brasa sobre cremoso de boniato",
+     "precios": [
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Barbacoa",
+   "columnas": [
+    "ración"
+   ],
+   "platos": [
+    {
+     "nombre": "Churrasco de pollo",
+     "precios": [
+      12
+     ]
+    },
+    {
+     "nombre": "Hamburguesa de ternera retinta con cheddar, bacon y huevo frito",
+     "precios": [
+      12
+     ]
+    },
+    {
+     "nombre": "Abanico",
+     "precios": [
+      16
+     ]
+    },
+    {
+     "nombre": "Entraña de angus",
+     "precios": [
+      16
+     ]
+    },
+    {
+     "nombre": "Solomillo de cerdo",
+     "precios": [
+      16
+     ]
+    },
+    {
+     "nombre": "Tiras ibéricas",
+     "precios": [
+      16
+     ]
+    },
+    {
+     "nombre": "Lomo bajo de vaca",
+     "precios": [
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Postres",
+   "columnas": [
+    ""
+   ],
+   "platos": [
+    {
+     "nombre": "Tarta de la abuela",
+     "precios": [
+      6
+     ]
+    },
+    {
+     "nombre": "Sopa fría de chocolate blanco con trozos de brownie",
+     "precios": [
+      6
+     ]
+    },
+    {
+     "nombre": "Tarta de galleta Lotus",
+     "precios": [
+      6
+     ]
+    },
+    {
+     "nombre": "Tarta de queso Payoyo al horno",
+     "precios": [
+      6
+     ]
+    },
+    {
+     "nombre": "Torrija de pan brioche caramelizada con crema de queso mascarpone y helado de avellana",
+     "precios": [
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "columnas": [
+    "botella"
+   ],
+   "platos": [
+    {
+     "nombre": "Finca Resalso · 100% tinto fino (Emilio Moro)",
+     "precios": [
+      15
+     ]
+    },
+    {
+     "nombre": "Pruno · 90% tempranillo, 10% cabernet sauvignon (Finca Villacreces)",
+     "precios": [
+      17
+     ]
+    },
+    {
+     "nombre": "Carmelo Rodero · 100% tinta del país",
+     "precios": [
+      17.5
+     ]
+    },
+    {
+     "nombre": "Pago de Capellanes · 100% tempranillo",
+     "precios": [
+      21
+     ]
+    },
+    {
+     "nombre": "Matarromera · 100% tinta del país",
+     "precios": [
+      25
+     ]
+    },
+    {
+     "nombre": "Protos Roble · 100% tinto fino",
+     "precios": [
+      14
+     ]
+    },
+    {
+     "nombre": "Emilio Moro · 100% tinto fino",
+     "precios": [
+      24
+     ]
+    },
+    {
+     "nombre": "Vilano Roble · 100% tempranillo",
+     "precios": [
+      12
+     ]
+    },
+    {
+     "nombre": "Vilano Black · 100% tempranillo",
+     "precios": [
+      14
+     ]
+    },
+    {
+     "nombre": "La Baraja · 75% tinto fino, 15% cabernet, 10% merlot (Vilano)",
+     "precios": [
+      32
+     ]
+    }
+   ],
+   "titulo": "Carta de vinos · Ribera del Duero"
+  },
+  {
+   "columnas": [
+    "botella"
+   ],
+   "platos": [
+    {
+     "nombre": "Ramón Bilbao · 100% tempranillo",
+     "precios": [
+      14
+     ]
+    },
+    {
+     "nombre": "Azpilicueta · 85% tempranillo, 10% graciano, 5% mazuelo",
+     "precios": [
+      14
+     ]
+    },
+    {
+     "nombre": "Luis Cañas · 100% tempranillo",
+     "precios": [
+      16
+     ]
+    },
+    {
+     "nombre": "Muga · 70% tempranillo, 20% garnacha, 5% graciano, 5% mazuelo",
+     "precios": [
+      23
+     ]
+    },
+    {
+     "nombre": "Viña Ardanza Reserva · 78% tempranillo, 22% garnacha (La Rioja Alta)",
+     "precios": [
+      28
+     ]
+    },
+    {
+     "nombre": "Marqués de Vargas · 80% tempranillo, 15% mazuelo, 5% garnacha",
+     "precios": [
+      23
+     ]
+    }
+   ],
+   "titulo": "Carta de vinos · Riojas"
+  },
+  {
+   "columnas": [
+    "botella"
+   ],
+   "platos": [
+    {
+     "nombre": "José Pariente · 100% verdejo (D.O. Rueda)",
+     "precios": [
+      16
+     ]
+    },
+    {
+     "nombre": "Árabe · 100% sauvignon blanc (Sani)",
+     "precios": [
+      11
+     ]
+    },
+    {
+     "nombre": "Ramón Bilbao · 100% verdejo (D.O. Rueda)",
+     "precios": [
+      12
+     ]
+    },
+    {
+     "nombre": "Protos · 100% verdejo (D.O. Rueda)",
+     "precios": [
+      12
+     ]
+    },
+    {
+     "nombre": "Viña Esmeralda · 85% moscatel, 15% gewürztraminer (Torres)",
+     "precios": [
+      14.5
+     ]
+    },
+    {
+     "nombre": "Martín Códax · 100% albariño",
+     "precios": [
+      16
+     ]
+    },
+    {
+     "nombre": "Viña Sol · 80% garnacha blanca, 20% parellada (Torres)",
+     "precios": [
+      12
+     ]
+    }
+   ],
+   "titulo": "Carta de vinos · Blancos"
+  },
+  {
+   "columnas": [
+    "copa",
+    "botella"
+   ],
+   "platos": [
+    {
+     "nombre": "Solera",
+     "precios": [
+      2.5,
+      12
+     ]
+    },
+    {
+     "nombre": "Pedro Ximénez",
+     "precios": [
+      2,
+      10
+     ]
+    },
+    {
+     "nombre": "Alfonso",
+     "precios": [
+      2.5,
+      12
+     ]
+    },
+    {
+     "nombre": "Tío Pepe",
+     "precios": [
+      2.5,
+      12
+     ]
+    },
+    {
+     "nombre": "San León",
+     "precios": [
+      2,
+      10
+     ]
+    },
+    {
+     "nombre": "Papirusa",
+     "precios": [
+      3,
+      14
+     ]
+    }
+   ],
+   "titulo": "Dulces y generosos"
+  },
+  {
+   "columnas": [
+    "botella"
+   ],
+   "platos": [
+    {
+     "nombre": "Vilano Think Pink Espumoso · 100% tempranillo",
+     "precios": [
+      12
+     ]
+    }
+   ],
+   "titulo": "Rosado Ribera del Duero"
+  }
+ ]
+}
