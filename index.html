@@ -9,7 +9,8 @@
 :root{--crema:#faf6ef;--burdeos:#7a1f2b;--tinta:#22201d;--suave:#8a7f72}
 *{box-sizing:border-box}body{margin:0;background:var(--crema);color:var(--tinta);font-family:Georgia,'Times New Roman',serif}
 header{text-align:center;padding:2.2rem 1rem 1rem}
-.logo{font-size:2.6rem;line-height:1;color:var(--tinta)}
+.logo-img{width:92px;height:92px;border-radius:50%;border:1px solid #e7ddcd}
+.hero{max-width:720px;margin:1rem auto 0;padding:0 1.1rem}.hero-card{background:linear-gradient(135deg,#7a1f2b,#4a121c);color:#faf6ef;border-radius:18px;padding:1.4rem 1.3rem}.hero-card h2{color:#faf6ef;margin:0 0 .4rem}.hero-card p{margin:0;opacity:.92;line-height:1.5}
 h1{margin:.2rem 0 0;font-size:1.9rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
 .lema{color:var(--burdeos);letter-spacing:.35em;text-transform:uppercase;font-size:.75rem;margin-top:.35rem}
 .datos{color:var(--suave);font-size:.9rem;margin-top:.8rem}
@@ -30,11 +31,12 @@ footer{text-align:center;color:var(--suave);font-size:.85rem;padding:2rem 1rem 3
 </head>
 <body>
 <header>
-<div class="logo">A</div>
+<img class="logo-img" src="logo.svg" alt="Alberto Mancheño">
 <h1>Alberto Mancheño</h1>
 <div class="lema">Tapeo de mercado</div>
 <div class="datos" id="datos"></div>
 </header>
+<div class="hero"><div class="hero-card"><h2>Tapeo de mercado en Montequinto</h2><p>Producto de mercado, tapeo cuidado y carta de vinos para compartir. Ensaladilla de gambas cristal, mojama con trufa, barbacoa y postres de la casa.</p></div></div>
 <nav id="nav"></nav>
 <main id="carta"></main>
 <footer>Precios en euros, IVA incluido.</footer>
@@ -44,7 +46,7 @@ fetch('carta.json').then(r=>r.json()).then(d=>{
   document.getElementById('datos').innerHTML=`${d.negocio.direccion} · <a href="tel:${d.negocio.telefono.replaceAll(' ','')}">${d.negocio.telefono}</a> · <a href="${d.negocio.instagram}">Instagram</a>`;
   const nav=document.getElementById('nav'),main=document.getElementById('carta');
   const secciones=[];
-  if(d.fueraDeCarta&&d.fueraDeCarta.length)secciones.push({titulo:'Fuera de carta',columnas:[''],platos:d.fueraDeCarta,fuera:true});
+  secciones.push({titulo:'Fuera de carta',columnas:[''],platos:(d.fueraDeCarta&&d.fueraDeCarta.length)?d.fueraDeCarta:[{nombre:'Pregunta por los fuera de carta del día',precios:[null]}],fuera:true});
   secciones.push(...d.secciones);
   secciones.forEach((s,i)=>{
     const id='s'+i;
